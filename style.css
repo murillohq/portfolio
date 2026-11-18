@@ -500,6 +500,7 @@ header.nav-hidden {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  pointer-events: none;
 }
 
 .projeto-shadow-card .top {
@@ -540,6 +541,7 @@ header.nav-hidden {
   display: flex;
   text-decoration: none;
   transition: background-color 0.2s ease;
+  pointer-events: auto;
 }
 
 .projeto-shadow-card .bookmark .bookmark-icn {
@@ -569,6 +571,13 @@ header.nav-hidden {
   border-radius: 20px;
   overflow: hidden;
   z-index: 0;
+  display: block;
+}
+
+.projeto-shadow-card .card-bg:focus-visible {
+  z-index: 2;
+  outline: 3px solid #fff;
+  outline-offset: 3px;
 }
 
 .projeto-shadow-card .card-bg::after {
